@@ -1,0 +1,1 @@
+2026-12-12T20:41:30+00:00 WARNING Email "customer_new_account" for user #2 failed to send: Невозможно инициализировать функцию mail. CONTEXT: {"email_type":"customer_new_account","status":"failed","recipient":"yulianakritskayaa","user":2}

@@ -1,0 +1,4 @@
+wp-content/cache/
+wp-content/debug.log
+.DS_Store
+Thumbs.db
